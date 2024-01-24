@@ -1,1 +1,4 @@
-Welcome to the SE-Star-Trek-Server wiki!
+# Welcome to CurvedHouse Gaming
+
+We host two Space Engineers Servers: [Star Trek PvE](https://github.com/jayph/SE-Star-Trek-Server/wiki/Star-Trek-PvE) and Halo Wars PvP.
+
