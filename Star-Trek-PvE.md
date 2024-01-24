@@ -13,5 +13,6 @@ The server is PvE. This is enforced via a plugin. However, there is a PvP area c
 
 ## Announcements
 
-## Important
-* Npc's are blacklisted from Earth, Mars, and the moons. Everywhere else npc's are allowed and they are very dangerous.
+## Quantum Hangar
+
+## Need Help?
