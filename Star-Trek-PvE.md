@@ -10,7 +10,9 @@ Grids (stations or ships) that do not meet the following requirements are subjec
 ## PvE vs PvP
 The server is PvE. This is enforced via a plugin. However, there is a PvP area called "Battle Zone". You should have a GPS marker for the center of the zone.
 ## Restart and Cleanup Schedule
+The Star Trek PvE Server performs major cleanup and restart every 6 hours at 2:00 am, 8:00 am, 2:00 pm, and 8:00 pm MST (-7 UTC).
 
+Minor cleanup (npc trash) is performed every 20 minutes: on the hour, 20 minutes past the hour, and 40 minutes past the hour.
 ## Announcements
 
 ## Quantum Hangar
