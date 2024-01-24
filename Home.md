@@ -23,3 +23,5 @@ Joining out Discord is not required, but is the best way to reach staff or learn
 We use a number of scripts to keep our servers running at top speed by removing old npc and trash grids.
 See each server's information page for specific cleanup details.
 
+## Need Help?
+Best way to receive help with the server is to message us on discord.
