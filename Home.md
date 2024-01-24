@@ -1,6 +1,12 @@
 # Welcome to CurvedHouse Gaming
 
 We host two Space Engineers Servers: [Star Trek PvE](https://github.com/jayph/SE-Star-Trek-Server/wiki/Star-Trek-PvE) and [Halo Wars PvP](https://github.com/jayph/SE-Star-Trek-Server/wiki/Halo-Wars-PvP)
+
+| Server        | IP:Port               | Description                                                     |
+| ------------- |-----------------------| ----------------------------------------------------------------|
+| Star Trek PvE | 159.118.153.215:28003 | Star Trek universe featuring the Star Trek Mod Pack by Qarannia |
+| Halo Wars PvP | 159.118.153.215:28001 | Halo universe featuring the Halo UNSC Ship Weapons mod          |
+
 ## Discord
 Find our Discord at: [CurvedHouse Gaming](https://discord.gg/xdgRKamTwC)
 
