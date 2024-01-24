@@ -22,4 +22,15 @@ We are using the Quantum Hangar Plugin. Since server performance is directly rel
 | !hangar save   | !h save   | Stores the grid you are looking at in the hangar        |
 | !hangar list   | !h list   | Displays a list of stored grids and hangar slot numbers |
 | !hangar load # | !h load # | Load the grid stored in the slot number                 |
+## Block Limiter
+We are using the Block Limiter plugin. This is necessary to protect server performance.
+
+To learn about the limits, and see how many of the affected blocks you have, type
+
+`!blocklimit mylimit`
+
+in in-game chat.
 ## Need Help?
+If you need assistance from an admin, please post a message on our discord.
+
+All server commands available to players can be reviewed with the command `!longhelp`
