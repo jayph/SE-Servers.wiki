@@ -14,7 +14,12 @@ The Star Trek PvE Server performs major cleanup and restart every 6 hours at 2:0
 
 Minor cleanup (npc trash) is performed every 20 minutes: on the hour, 20 minutes past the hour, and 40 minutes past the hour.
 ## Announcements
-
+Announcements concerning the servers are posted on our Discord.
 ## Quantum Hangar
-
+We are using the Quantum Hangar Plugin. Since server performance is directly related to the number of grids in the server, we ask that you store unused grids in the quantum hangar.
+| Command        | Shortcut  | Action                                                  |
+|----------------|-----------|---------------------------------------------------------|
+| !hangar save   | !h save   | Stores the grid you are looking at in the hangar        |
+| !hangar list   | !h list   | Displays a list of stored grids and hangar slot numbers |
+| !hangar load # | !h load # | Load the grid stored in the slot number                 |
 ## Need Help?
