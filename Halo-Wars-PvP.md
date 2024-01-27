@@ -1,5 +1,9 @@
 The Space Engineers Halo Wars PvP was created for fans of large spaceships battling with large guns
 
+# Where to Start
+
+# Cleanup Rules
+
 ## Important
 This is a open PvP server. That means that another player can attack you at any time without warning.
 
