@@ -1,10 +1,20 @@
 The Space Engineers Halo Wars PvP was created for fans of large spaceships battling with large guns
 
-# Where to Start
+## Where to Start
 
-# Cleanup Rules
+## Cleanup Rules
 
-## Important
+## Restart and Cleanup Schedule
+
+## Scripts
+
+## Announcements
+
+## Quantum Hangar
+
+## Auto-Hangar
+
+## Block
 This is a open PvP server. That means that another player can attack you at any time without warning.
 
 But... offline raiding is not permitted. If a player is offline, you may not attack their ships or bases.
