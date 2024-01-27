@@ -7,6 +7,7 @@ Grids (stations or ships) that do not meet the following requirements are subjec
 * Must have a beacon. Doesn't have to be turned on. Doesn't have to be completely built. A frame containing a single steel plate is sufficient.
 * Must have 20 or more blocks
 * Must be renamed. Default grid names (Small Grid xxxx, Large Grid xxxx, or Static Grid xxxx) will be deleted.
+* Must be powered.
 ## PvE vs PvP
 The server is PvE. This is enforced via a plugin. However, there is a PvP area called "Battle Zone". You should have a GPS marker for the center of the zone.
 ## Restart and Cleanup Schedule
