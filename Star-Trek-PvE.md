@@ -12,7 +12,7 @@ Grids (stations or ships) that do not meet the following requirements are subjec
 * Must be powered.
 
 ## PvE vs PvP
-The server is PvE. This is enforced via a plugin. However, there is a PvP area called "Battle Zone". You should have a GPS marker for the center of the zone.
+The server is PvE. This is enforced via a plugin. However, there is a PvP area called "Battle Zone". You should have a GPS marker for the center of the zone. The zone has a radius of 100 km. A message will be displayed on your HUD when entering or leaving the Battle Zone.
 
 ## Restart and Cleanup Schedule
 The Star Trek PvE Server performs major cleanup and restart every 6 hours at 2:00 am, 8:00 am, 2:00 pm, and 8:00 pm MST (-7 UTC).
