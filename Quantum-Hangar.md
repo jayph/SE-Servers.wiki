@@ -1,0 +1,1 @@
+Quantum Hangar is a plugin that runs on the Torch server. It provides storage for grids (ships and stations) that aren't currently being used. These grids can be restored from the hangar at the player's convenience.
