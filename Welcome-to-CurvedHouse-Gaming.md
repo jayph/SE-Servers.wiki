@@ -1,4 +1,3 @@
-# Welcome to CurvedHouse Gaming
 Our goal is to provide a fun and friendly place for people to enjoy the game Space Engineers.
 * Be repectful to each other
 * Your messages, posts, and character and grid names should be family friendly
