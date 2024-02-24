@@ -1,5 +1,9 @@
 The Space Engineers Halo Wars PvP was created for fans of large spaceships battling with large guns
 
+*** Please Note: ***
+
+**The Halo Wars PvP server is scheduled to be permanently closed on March 5th, 2024.**
+
 ## Where to Start
 Npc's are blacklisted from Earth. If you want a safe place to get started, That is your only choice.
 On all other planets, moons and in space npc's are allowed and they are very dangerous.
