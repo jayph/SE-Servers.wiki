@@ -1,7 +1,7 @@
 The Star Trek PvE server was created for fans of the Star Trek universe.
 
 ## Where to Start
-Npc's are blacklisted from Earth, Mars, and the moons. If you want a safe place to get started, choose one of these locations.
+Npc's are blacklisted from Earth, Earth's moon and Alien Planet's moon. If you want a safe place to get started, choose one of these locations.
 On all other planets and in space npc's are allowed and they are very dangerous.
 
 ## Cleanup Rules
