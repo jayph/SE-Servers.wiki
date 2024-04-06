@@ -5,7 +5,11 @@ There are no Jump Drives in Star Trek PvE. We use the Elite Dangerous: FSD Super
 You can, but it will have no benefit, other than redundancy. I.e. having more than one doesn't make you go faster.
 
 # Why won't my weapons fire?
-All of the weapons from the Star Trek Mod Pack require that the ship/station have a targeting sensor. The face of this blcok (the side with the detail) hs to be exposed to the outside.
+Several possibilities
+
+- All of the weapons from the Star Trek Mod Pack require that the ship/station have a targeting sensor. The face of this blcok (the side with the detail) hs to be exposed to the outside.
+- Make sure the weapons are turned on and, if appropriate, have the correct ammo.
+- Make sure 'Focus Fire' is turned off. This is supposed to restrict firing to you selected target. Ime, it just prvents the weapons from operating.
 
 # How to I make the Nanobot Drill and Fill just collect ore?
 In the terminal for the Drill and Fill:
