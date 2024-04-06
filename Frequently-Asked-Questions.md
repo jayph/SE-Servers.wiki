@@ -3,3 +3,12 @@ There are no Jump Drives in Star Trek PvE. We use the Elite Dangerous: FSD Super
 
 # Can I still have multiple FSD drives?
 You can, but it will have no benefit, other than redundancy. I.e. having more than one doesn't make you go faster.
+
+# Why won't my weapons fire?
+All of the weapons from the Star Trek Mod Pack require that the ship/station have a targeting sensor. The face of this blcok (the side with the detail) hs to be exposed to the outside.
+
+# How to I make the Nanobot Drill and Fill just collect ore?
+In the terminal for the Drill and Fill:
+1. set the work mode to Collect.
+2. In the "Settings for Drilling" section, enable/disable ores depending on your interests. Unless you want to gather stone, make sure it is disabled.
+3. In the "Settings for Collecting" section, disable 'Stone' (unless you want to gather stone.
