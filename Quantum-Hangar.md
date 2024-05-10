@@ -1,8 +1,8 @@
 ## What are the commands?
 * `!h save` - while looking at the grid will store it in the hangar
 * `!h list` - will display in the chat window a list of grids in the hangar and their id numbers
-* `!h load #` - will load the grid specified by the number in the location it was saved from
-* `!h load # true` - will load the grid specified by the number at the player's location
+* `!h load #` - will load the grid specified by the number in the player's location
+* `!h load # false` - will load the grid specified by the number at the grid's original position
 
 ## What is Quantum Hangar?
 Quantum Hangar is a plugin that runs on the Torch server. It provides storage for grids (ships and stations) that aren't currently being used. These grids can be restored from the hangar at the player's convenience.
