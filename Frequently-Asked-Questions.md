@@ -4,6 +4,9 @@ There are no Jump Drives in Star Trek PvE. We use the Elite Dangerous: FSD Super
 # Can I still have multiple FSD drives?
 You can, but it will have no benefit, other than redundancy. I.e. having more than one doesn't make you go faster.
 
+# How do I speed up/slow down with the frameshift drive?
+'w' key to speed up, 's' key to slow down. Minimum FSD speed is 1 km/s. Maximum FSD speed is 50 km/s.
+
 # Why won't my weapons fire?
 Several possibilities
 
