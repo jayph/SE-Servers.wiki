@@ -24,7 +24,7 @@ Scripts, running in program blocks, can be a significant load on the server. The
 
 If you would like to use scripts, you must ask for the scripter role while you are in-game, either in chat or in the discord. The scripter role can only be given while you are in-game.
 
-Please be aware that if you use of scripts causes a problem for the server, you will be asked to change what you are doing, or even potentially lose the scripter role.
+Please be aware that if your use of scripts causes a problem for the server, you will be asked to change what you are doing, or even potentially lose the scripter role.
 
 ## Announcements
 Announcements concerning the servers are posted on our Discord.
