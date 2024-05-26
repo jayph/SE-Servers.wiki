@@ -10,7 +10,7 @@ You can, but it will have no benefit, other than redundancy. I.e. having more th
 ## Why won't my weapons fire?
 Several possibilities
 
-- All of the weapons from the Star Trek Mod Pack require that the ship/station have a targeting sensor. The face of this block (the side with the detail) hs to be exposed to the outside.
+- All of the weapons from the Star Trek Mod Pack require that the ship/station have a targeting sensor. The face of this block (the side with the detail) has to be exposed to the outside.
 - Make sure the weapons are turned on and, if appropriate, have the correct ammo.
 - Make sure 'Focus Fire' is turned off. This is supposed to restrict firing to your selected target. Ime, it just prvents the weapons from operating.
 
