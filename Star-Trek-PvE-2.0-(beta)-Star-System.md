@@ -4,10 +4,10 @@ Star Trek ores can be found in and near the visible accretion belt.
 | Planet | Moon | Size | Gravity | Atmosphere | Hazard | Spawnable | Ores |
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | Atlas |  | 150 km | n/a | n/a | gas giant | no | n/a |
-|  | Moros |  |  |  |  |  |
-|  | Proteus |  |  |  |  |  |
-|  | Soteria |  |  |  |  |  |
-| Avarga|  |  |  |  |  |  |
+|  | Moros | 65 km | 1.2 g | oxygen - high? | ? | very hard | Fe, Ni, Si, Co, Mg, Ag, Au, PT, Ur |
+|  | Proteus | 19 km |  |  |  |  |
+|  | Soteria | 65 km |  |  |  |  |
+| Avarga |  | 600 km | n/a | n/a | gas giant | no | n/a |
 |  | Bek |  |  |  |  |  |
 |  | Dund |  |  |  |  |  |
 |  | Sar |  |  |  |  |  |
