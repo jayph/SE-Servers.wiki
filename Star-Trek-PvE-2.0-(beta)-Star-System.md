@@ -21,14 +21,14 @@ Star Trek ores can be found in and near the visible accretion belt.
 | GasGiant |  | 1000 km | n/a | n/a | gas giant | n/a | n/a |
 | Jovan |  | 120 km |  |  |  |  |
 | Komorebi |  | 90 km | 1.14 g | high |  | hard | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ur, Ice |
-| Orlunda |  | 120 km |  |  |  |  |
-| Pyke |  | 120 km |  |  |  |  |
+| Orlunda |  | 120 km | 1.12 g | high |  | hard | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ur, Ice |
+| Pyke |  | 120 km | 1.42 g | low | ice only in rocks | hard | Fe, Ni, Si, Co, Mg, Ag, Au, Ur, Ice |
 | Salus |  | 120 km |  |  |  |  |
 |  | Agon | 40 km |  |  |  |  |
 |  | Dike | 19 km |  |  |  |  |
 |  | Mordax | 40 km |  |  |  |  |
 |  | Thalia | 50 km |  |  |  |  |
-| Satreus |  | 60 km |  |  |  |  |
-| Spilskinanke |  | 120 km |  |  |  |  |
-|  | Alglo | 19 km |  |  |  |  |
-| Tacon |  | 60 km |  |  |  |  |
+| Satreus |  | 60 km | 0.95 g | high |  | ? | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ice |
+| Spilskinanke |  | 120 km | 1.0 g | high |  | medium | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ice |
+|  | Alglo | 19 km | 1.15 g | none |  | hard | Fe, Ni, Si, Co, Mg, Ag, Au, Ur, Ice |
+| Tacon |  | 60 km | 1.9 g | none | rust planet | hard | Fe, Ni, Si, Co, Ag, Au, Ice |
