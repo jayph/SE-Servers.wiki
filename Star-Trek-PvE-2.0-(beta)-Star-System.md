@@ -2,7 +2,7 @@ The center of the star system (gps 0:0:0) is a large black hole. This black hole
 Star Trek ores can be found in and near the visible accretion belt.
 
 | Planet | Moon | Size | Gravity | Atmosphere | Hazard | Spawn Difficulty | Ores |
-| --- | --- | --- | --- | --- | --- | --- | ---|
+| --- | --- | ------- | --- | --- | --- | --- | ---|
 | Atlas |  | 150 km | n/a | n/a | gas giant | n/a | n/a |
 |  | Moros | 65 km | 1.2 g | high? | ? | very hard | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ur, Ice |
 |  | Proteus | 19 km | 0.2 g | none |  | medium | Fe, Ni, Si, Co, Mg, Ag, Au, Ice |
