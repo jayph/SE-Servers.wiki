@@ -2,7 +2,7 @@ The center of the star system (gps 0:0:0) is a large black hole. This black hole
 Star Trek ores can be found in and near the visible accretion belt.
 
 | Planet | Moon | Gravity | Atmosphere | Hazard | Spawnable | Ores |
-| ------
+| ------ | --- | --- | --- | --- | --- | --- |
 | Atlas |  |  |  |  |  |  |
 |  | Moros |  |  |  |  |  |
 |  | Proteus |  |  |  |  |  |
@@ -11,11 +11,11 @@ Star Trek ores can be found in and near the visible accretion belt.
 |  | Bek |  |  |  |  |  |
 |  | Dund |  |  |  |  |  |
 |  | Sar |  |  |  |  |  |
-|  | Tomor |  |  |  |  |  |
-| Avernus |  |  |  |  |  |  |
-| Bylen |  |  |  |  |  |  |
-| Caldera |  |  |  |  |  |  |
-| Cascadia |  |  |  |  |  |  |
+|  | Tomor      |  |  |  |  |  |
+| Avernus       |  |  |  |  |  |  |
+| Bylen         |  |  |  |  |  |  |
+| Caldera       |  |  |  |  |  |  |
+| Cascadia      |  |  |  |  |  |  |
 | Cracked-World |  |  |  |  |  |  |
 | Dover |  |  |  |  |  |  |
 | GasGiant |  |  |  |  |  |  |
