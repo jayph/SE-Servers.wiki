@@ -13,7 +13,6 @@ Star Trek ores can be found in and near the visible accretion belt.
 |  | Sar | 85 km | 0.5 g | none |  | medium | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ice |
 |  | Tomor      | 50 km | 0.35 g | high |  | easy | Fe, Ni, Si, Co, Ag, Ice |
 | Avernus       |  | 120 km | 1.0 g | high |  | easy | Fe, Ni, Si, Co, Mg, Ag, Au, Ice |
-| Bylen         |  | 1000 km | n/a | n/a | gas giant | n/a | n/a |
 | Caldera       |  | 120 km | 1.16 g | low | lava | hard | Fe, Ni, Si, Co, Ag, Au, Pt, Ur, Ice |
 | Cascadia      |  | 120 km | 1.08 g | high? |  | ? | ?|
 | Cracked-World |  | 70 km | 0.85 g | high | atmosphere only in crack, ice only at poles | very hard | Fe, Ni, Si, Co, Mg, Ag, Au, Ur, Ice |
