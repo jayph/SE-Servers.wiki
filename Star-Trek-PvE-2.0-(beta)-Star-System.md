@@ -17,5 +17,3 @@ The center of the star system (gps 0:0:0) is a large black hole. This black hole
 |  | Mordax | 40 km | 0.8 g | none | corrosive weather | hard | Fe, Ni, Si, Co, Mg, Ag, Au, Ice |
 |  | Thalia | 50 km | 0.9 g | medium |  | medium | Fe, Ni, Si, Co, Mg, Ag, Au, Ice |
 | Satreus |  | 60 km | 0.95 g | high |  | ? | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ice |
-| Spilskinanke |  | 120 km | 1.0 g | high | Ring | medium | Fe, Ni, Si, Co, Mg, Ag, Au, Pt, Ice |
-|  | Alglo | 19 km | 1.15 g | none |  | hard | Fe, Ni, Si, Co, Mg, Ag, Au, Ur, Ice |
