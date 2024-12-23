@@ -1,8 +1,10 @@
 The Star Trek PvE server was created for fans of the Star Trek universe.
 
+## NOTICE:
 There are currently 2 servers: Star Trek PvE and Star Trek PvE 2.0.
 
 If you are just starting out please use Star Trek PvE 2.0. The Original Star Trek PvE server will not be updated.
+
 ## Where to Start
 Npc's are blacklisted from Earth, Earth's moon and Alien Planet's moon. If you want a safe place to get started, choose one of these locations.
 On all other planets and in space npc's are allowed and they are very dangerous.
