@@ -13,6 +13,9 @@ Currently, the reward is:
 * 2,000 Platinum ingots, 50% chance
 * 2,000 Uranium ingots, 50% chance
 
+## How do I use the Quantum Hangar
+See the section on Quantum Hangar in the menu on the right.
+
 ## Why can't I build a Jump Drive?
 There are no Jump Drives in Star Trek PvE. We use the Elite Dangerous: FSD Supercruise mod instead, as it is much more like the warp drive in the Star Trek universe.
 
