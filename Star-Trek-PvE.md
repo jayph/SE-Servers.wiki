@@ -1,8 +1,14 @@
 The Star Trek PvE server was created for fans of the Star Trek universe.
 
 ## Where to Start
-Npc's are blacklisted from Earth, Earth's moon and Alien Planet's moon. If you want a safe place to get started, choose one of these locations.
+The planets Avernus and Dover, and the moon Soteria, have npc exclusion zones around them. 500 km radius from the center of planets and 250 km from the center of the moon. No npc's (except for Trade Operators Coalition stations and ships) can spawn within these exclusion zones. If you want a safe place to get started, choose one of these locations.
+
 On all other planets and in space npc's are allowed and they are very dangerous.
+
+The gravity well of the Black Hole is the home of a very dangerous faction, the Tholians.
+
+## Star System
+To see the details of the planets/moons in the star system, please see the star system page in the menu on the right.
 
 ## Cleanup Rules
 Grids (stations or ships) that do not meet the following requirements are subject to deletion during cleanup
