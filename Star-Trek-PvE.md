@@ -18,7 +18,7 @@ Grids (stations or ships) that do not meet the following requirements are subjec
 * Must be powered.
 
 ## PvE vs PvP
-The server is PvE. This is enforced via a plugin. However, there is a PvP area called "Battle Zone". You should have a GPS marker for the center of the zone. The zone has a radius of 100 km. A message will be displayed on your HUD when entering or leaving the Battle Zone.
+The server is PvE. This is enforced via a plugin. We don't currently have a PvP zone. Let us know if this is something your are interested in.
 
 ## Restart and Cleanup Schedule
 The Star Trek PvE Server performs major cleanup and restart every 6 hours at 2:00 am, 8:00 am, 2:00 pm, and 8:00 pm MST (-7 UTC).
@@ -44,7 +44,7 @@ We are using the Quantum Hangar Plugin. Since server performance is directly rel
 | !hangar list   | !h list   | Displays a list of stored grids and hangar slot numbers |
 | !hangar load # | !h load # | Load the grid stored in the slot number                 |
 ## Auto-Hangar
-If you have not logged in for 14 days, your grids will automatically be hangared.
+If you have not logged in for 10 days, your grids will automatically be hangared.
 
 ## Block Limiter
 We are using the Block Limiter plugin. This is necessary to protect server performance.
@@ -56,7 +56,7 @@ To learn about the limits, and see how many of the affected blocks you have, typ
 in in-game chat.
 
 ## Grid Backups
-We use the Grid Backup plugin. This saves every player grid every 30 minutes. In the event of an accidental destruction of a grid, it may be possible to restore the grid from the backup. Backup are saved for 10 days.
+We use the Grid Backup plugin. This saves every player grid (except for respawn rovers/ships) every 30 minutes. In the event of an accidental destruction of a grid, it may be possible to restore the grid from the backup. Backup are saved for 10 days.
 
 ## Star Trek Mod Pack
 The Star Trek Mod Pack contains a number of blocks that operate differently from the vanilla game. To learn more: [Star Trek Mod Pack Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2685956112)
