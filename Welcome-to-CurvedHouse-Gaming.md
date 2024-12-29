@@ -7,7 +7,7 @@ We host the Space Engineers Server: [Star Trek PvE](https://github.com/jayph/SE-
 
 | Server        | IP:Port               | Description                                                     |
 | ------------- |-----------------------| ----------------------------------------------------------------|
-| Star Trek PvE | 159.118.153.215:28003 | Star Trek universe featuring the Star Trek Mod Pack by Qarannia |
+| Star Trek PvE | 159.118.153.215:28001 | Star Trek universe featuring the Star Trek Mod Pack by Qarannia |
 
 The server is physically located in Arizona, USA.
 
