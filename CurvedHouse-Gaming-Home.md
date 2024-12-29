@@ -1,1 +1,4 @@
-Welcome to the CurvedHouse Gaming wiki!
+Welcome to the CurvedHouse Gaming!
+# About CurvedHouse Gaming
+
+# About Our Server
