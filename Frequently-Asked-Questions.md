@@ -1,3 +1,18 @@
+## How do I vote for the server?
+In chat, enter '!voteus' (no quotes). You'll have to click to leave steam, then click stem login to register your vote. You can vote once each day.
+
+After voting, enter '!reward' (no quotes) in chat to receive your goodies. Make sure you have plenty of room in your personal inventory. You can receive the reward is there is no place to put it.
+
+Currently, the reward is:
+* 25 Zone Chips, 100% chance
+* 100,000 Space Credits, 100% chance
+* 2,000 Aluminum ingots, 50% chance
+* 2,000 Dilithium ingots, 50% chance
+* 2,000 Duranium ingots, 50% chance
+* 2,000 Tritanium ingots, 50% chance
+* 2,000 Platinum ingots, 50% chance
+* 2,000 Uranium ingots, 50% chance
+
 ## Why can't I build a Jump Drive?
 There are no Jump Drives in Star Trek PvE. We use the Elite Dangerous: FSD Supercruise mod instead, as it is much more like the warp drive in the Star Trek universe.
 
